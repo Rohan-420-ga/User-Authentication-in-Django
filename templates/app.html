@@ -1,0 +1,31 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="{% static 'app.css' %}">
+</head>
+<body>
+
+    <i>
+        {% if user_age >= 18 %} he is adult {%else %} is a boy {% endif%}
+
+
+    </i><br>
+
+{% for i in user_details %}
+       <i> {{ i.name}}</i>
+       <i> {{ i.age }}</i> 
+       <i>{{ i.gender }}</i> 
+       <br>
+        
+
+{% endfor %}
+
+ <h3> welcome to {{user_name}}</h3>
+    
+</body>
+</html>

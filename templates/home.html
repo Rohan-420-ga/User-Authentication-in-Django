@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f5f5f5;
+            color: #333;
+            margin: 0;
+            padding: 0;
+        }
+        h1 {
+            color: #2c3e50;
+            margin: 1em 0;
+            text-align: center;
+        }
+        .center {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            min-height: 40vh;
+            
+            text-align: center;
+        }
+        .link-container {
+            margin: 2em auto;
+            max-width: 600px;
+            padding: 1em;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        a {
+            display: inline-block;
+            margin-top: 1em;
+            padding: 0.8em 1.5em;
+            background-color: #3498db;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+            font-weight: bold;
+        }
+        a:hover {
+            background-color: #2980b9;
+        }
+        strong {
+            font-weight: bold;
+        }
+
+        strong b {
+            font-weight: normal;
+        }
+
+        .link-text {
+            margin-bottom: 1em;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+    </style>
+</head>
+<body>
+    <div class="center">
+        <h1>THIS IS HOME PAGE</h1>
+    </div>
+    <div class="link-container">
+        <div class="link-text">
+            Click the link to about page
+        </div>
+        <a href="{% url 'about' %}">ABOUT</a> 
+    </div>
+</body>
+</html>
